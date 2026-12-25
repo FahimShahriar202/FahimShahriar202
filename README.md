@@ -23,7 +23,7 @@
 ```js
 const fahim = {
   role: "Software Engineer",
-  location: "Bangladesh",
+  location: "Dhaka, Bangladesh",
 
   workingOn: [
     "Machine learning projects",
